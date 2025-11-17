@@ -1,0 +1,12 @@
+[
+  {
+    "nombre": "Camilo",
+    "edad": "27",
+    "correo": "camilo@gmail.com"
+  },
+  {
+    "nombre": "María José",
+    "edad": "24",
+    "correo": "mariajose@gmail.com"
+  }
+]
